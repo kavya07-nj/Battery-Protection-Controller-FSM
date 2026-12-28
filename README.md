@@ -1,4 +1,3 @@
-
 # FSM-Based Battery Protection Controller
 
 **Project Status:** In Progress
